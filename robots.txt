@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aleksey5elivanov.github.io/decor-/sitemap.xml

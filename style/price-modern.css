@@ -1,0 +1,51 @@
+
+/* =========================================================
+   MODERN PRICE SECTION
+   ========================================================= */
+.price-modern{margin-top:110px;}
+.price-modern__head{max-width:1080px;margin:0 auto 48px;text-align:center;}
+.price-modern__eyebrow{display:block;margin-bottom:12px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#a17b45;font-weight:700;}
+.price-modern__head h2{margin-bottom:14px;}
+.price-modern__head .price__description{max-width:900px;margin:0 auto;padding:0;}
+.price-modern__layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(340px,.8fr);gap:28px;align-items:stretch;}
+.price-modern__rates{border:1px solid rgba(176,139,87,.28);border-radius:22px;background:rgba(255,255,255,.72);overflow:hidden;box-shadow:0 16px 45px rgba(54,42,24,.06);}
+.price-modern__rates-head{display:flex;justify-content:space-between;align-items:end;padding:24px 28px 16px;border-bottom:1px solid rgba(43,43,43,.08);color:#777;text-transform:uppercase;font-size:11px;letter-spacing:.12em;}
+.price-modern__rates-head div{display:flex;flex-direction:column;gap:5px;}
+.price-modern__rates-head small{font-size:11px;letter-spacing:.04em;text-transform:none;color:#aaa;}
+.price-modern__rate{display:grid;grid-template-columns:minmax(0,1fr) auto 22px;gap:20px;align-items:center;padding:21px 28px;border-bottom:1px solid rgba(43,43,43,.08);transition:background .25s ease, padding .25s ease;}
+.price-modern__rate:hover{background:#fbf7ef;padding-left:32px;padding-right:24px;}
+.price-modern__rate div{min-width:0;display:flex;flex-direction:column;gap:5px;}
+.price-modern__rate strong{font-family:"Playfair Display",serif;font-size:21px;font-weight:600;color:#222;}
+.price-modern__rate span{font-size:13px;line-height:1.45;color:#777;}
+.price-modern__rate b{white-space:nowrap;font-size:16px;color:#9b733c;font-weight:700;}
+.price-modern__rate i{font-style:normal;font-size:21px;color:#b08b57;transition:transform .25s ease;}
+.price-modern__rate:hover i{transform:translateX(4px);}
+.price-modern__note{display:flex;gap:12px;padding:19px 28px;background:#f8f4ec;align-items:flex-start;}
+.price-modern__note span{font-size:18px;color:#b08b57;line-height:1.2;}
+.price-modern__note p{margin:0;font-size:12px;line-height:1.55;color:#777;}
+.price-modern__calculator{display:flex;flex-direction:column;padding:32px;border-radius:22px;background:#25231f;color:#fff;box-shadow:0 18px 48px rgba(25,20,14,.13);}
+.price-modern__calculator .price-modern__eyebrow{color:#d5b47e;}
+.price-modern__calculator-top h3{margin:0 0 12px;font-family:"Playfair Display",serif;font-size:30px;line-height:1.15;font-weight:600;color:#fff;}
+.price-modern__calculator-top p{margin:0 0 25px;font-size:14px;line-height:1.6;color:rgba(255,255,255,.68);}
+.price-modern__field{display:flex;flex-direction:column;gap:8px;margin-bottom:16px;}
+.price-modern__field>span{font-size:12px;color:rgba(255,255,255,.65);}
+.price-modern__field select,.price-modern__field input{width:100%;height:50px;border:1px solid rgba(255,255,255,.16);border-radius:10px;background:#302e29;color:#fff;padding:0 14px;font:inherit;outline:none;}
+.price-modern__field select:focus,.price-modern__field input:focus{border-color:#c8a45d;}
+.price-modern__input-wrap{position:relative;}
+.price-modern__input-wrap input{padding-right:55px;}
+.price-modern__input-wrap em{position:absolute;right:14px;top:50%;transform:translateY(-50%);font-style:normal;color:#aaa;font-size:13px;pointer-events:none;}
+.price-modern__result{display:grid;grid-template-columns:1fr auto;align-items:end;gap:2px 15px;margin:8px 0 20px;padding:17px 0;border-top:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12);}
+.price-modern__result span{font-size:12px;color:rgba(255,255,255,.62);}
+.price-modern__result strong{font-size:25px;color:#e0c08b;font-weight:700;white-space:nowrap;}
+.price-modern__result small{grid-column:1/-1;font-size:11px;color:rgba(255,255,255,.42);}
+.price-modern__cta{width:100%;border:0;cursor:pointer;background:#c8a45d!important;color:#201b14!important;min-height:54px;border-radius:10px;font-weight:700;}
+.price-modern__cta span{transition:transform .25s ease;}
+.price-modern__cta:hover span{transform:translateX(4px);}
+.price-modern__privacy{margin:12px 0 0;text-align:center;font-size:10px;line-height:1.5;color:rgba(255,255,255,.4);}
+.price-modern__factors{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:28px;border:1px solid rgba(43,43,43,.08);border-radius:18px;overflow:hidden;background:rgba(43,43,43,.08);}
+.price-modern__factors>div{padding:23px 22px;background:rgba(255,255,255,.58);}
+.price-modern__factors span{display:block;margin-bottom:18px;font-size:11px;letter-spacing:.15em;color:#b08b57;font-weight:700;}
+.price-modern__factors strong{display:block;margin-bottom:8px;font-family:"Playfair Display",serif;font-size:20px;color:#222;}
+.price-modern__factors p{margin:0;font-size:12px;line-height:1.55;color:#777;}
+@media (max-width:1050px){.price-modern__layout{grid-template-columns:1fr}.price-modern__calculator{max-width:none}.price-modern__factors{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:650px){.price-modern{margin-top:70px}.price-modern__head{margin-bottom:30px}.price-modern__layout{gap:18px}.price-modern__rates{border-radius:16px}.price-modern__rates-head{padding:18px 16px 12px}.price-modern__rate{grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:17px 16px}.price-modern__rate:hover{padding-left:16px;padding-right:16px}.price-modern__rate strong{font-size:17px}.price-modern__rate span{font-size:11px}.price-modern__rate b{font-size:13px}.price-modern__rate i{display:none}.price-modern__note{padding:15px 16px}.price-modern__calculator{padding:23px 18px;border-radius:16px}.price-modern__calculator-top h3{font-size:25px}.price-modern__factors{grid-template-columns:1fr;border-radius:16px}.price-modern__factors>div{padding:19px}.price-modern__factors span{margin-bottom:10px}}
